@@ -1,0 +1,42 @@
+[project]
+name = "anytraverse-experiments"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sattwik Kumar Sahu", email = "sattwik21@iiserb.ac.in" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "accelerate>=1.13.0",
+    "anytraverse>=1.0.9",
+    "einops>=0.8.2",
+    "natsort>=8.4.0",
+    "numpy>=2.4.3",
+    "opencv-python>=4.13.0.92",
+    "pyyaml>=6.0.3",
+    "rich>=14.3.3",
+    "scipy>=1.17.1",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
+    "transformers>=5.3.0",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+anytraverse-experiments = "anytraverse_experiments:main"
+
+[build-system]
+requires = ["uv_build>=0.9.5,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipython>=9.11.0",
+    "jupyter>=1.1.1",
+    "ruff>=0.15.6",
+]
+plot = [
+    "matplotlib>=3.10.8",
+    "seaborn>=0.13.2",
+]
